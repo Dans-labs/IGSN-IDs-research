@@ -69,9 +69,11 @@ export default function Form() {
           ...rest,
           geoLocations: toGeoLocations(geoLocations),
         })
-        setResult(await register({ data: payload }))
+        const response = await register({ data: payload })
+        setResult(response)
+        console.log(response)
         toastManager.add({
-          title: m.success({ id: result?.data.id ?? '' }),
+          title: m.success({ id: response?.data.id ?? '' }),
           type: 'success',
         })
       } catch (e) {
@@ -122,7 +124,17 @@ export default function Form() {
         </p>
       )}
       {result && (
-        <p className="text-green-500">{m.success({ id: result.data.id })}</p>
+        <p className="text-green-500">
+          {m.success({ id: result.data.id })}
+          <a
+            href={`https://doi.test.datacite.org/dois/${encodeURIComponent(result.data.id)}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block text-blue-500 underline"
+          >
+            View
+          </a>
+        </p>
       )}
     </form>
   )
@@ -201,7 +213,7 @@ function EssentialData({ form }: { form: AppFormLike }) {
   return (
     <>
       <form.AppField name="url">
-        {(field) => <field.TextField label={m.url()} />}
+        {(field) => <field.TextField label={m.url()} type="url" />}
       </form.AppField>
 
       <form.AppField name="creators">
