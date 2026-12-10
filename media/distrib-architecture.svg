@@ -12,8 +12,22 @@
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="background"
+     style="display:inline;fill:#e720eb;fill-opacity:1">
+    <rect
+       style="fill:#eedeee;fill-opacity:1;stroke:#8b8b8b;stroke-width:4.10691;stroke-linejoin:round;stroke-dasharray:2.17324, 13.0394;stroke-dashoffset:0;stop-color:#000000"
+       id="rect4013"
+       width="1034.7351"
+       height="654.82617"
+       x="20.608536"
+       y="19.513008" />
+  </g>
+  <g
      id="g1840"
-     transform="translate(21.732363,21.732364)">
+     transform="translate(21.732363,21.732364)"
+     style="display:inline">
     <text
        x="336"
        y="74.636604"
@@ -451,21 +465,21 @@
      id="namedview109"
      pagecolor="#ffffff"
      bordercolor="#000000"
-     borderopacity="0.25"
+     borderopacity="0.8"
      inkscape:showpageshadow="2"
-     inkscape:pageopacity="0.0"
+     inkscape:pageopacity="1"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      showgrid="false"
-     inkscape:zoom="4.3980805"
-     inkscape:cx="182.92071"
-     inkscape:cy="133.46732"
+     inkscape:zoom="1.0656157"
+     inkscape:cx="174.07776"
+     inkscape:cy="266.51258"
      inkscape:window-width="2252"
      inkscape:window-height="1447"
      inkscape:window-x="0"
      inkscape:window-y="36"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g1840" />
+     inkscape:current-layer="layer1" />
   <defs
      id="defs5">
     <rect
